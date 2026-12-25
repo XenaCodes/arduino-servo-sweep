@@ -13,6 +13,7 @@ This project is based on "Servo Motor SG90 Tower Pro - Arduino tutorial #24" by 
 
 ## Connections
 <img width="1024" height="576" alt="Image" src="https://github.com/user-attachments/assets/ddb7a74d-4387-4e65-90b3-9849a5b7f96d" />
+
 - Servo
   - Brown wire to the negative rail on the breadboard
   - Red wire to the 5V pin on the power supply module
@@ -23,7 +24,6 @@ This project is based on "Servo Motor SG90 Tower Pro - Arduino tutorial #24" by 
   - GND to the same negative rail
   
 ## How it works
-<img width="576" height="1024" alt="Image" src="https://github.com/user-attachments/assets/faed82c9-b183-4c91-aefd-3e5d4a161a68" />
 According to the SG90 datasheet, red is power (+), brown is ground (-) and yellow/orange is signal.
 The Arduino sends pulses to the servo through pin 8 (other digital pins work too, but avoid 0 and 1). The length of each pulse sets the angle. Two for loops move it from 0 to 180 degrees and back, one degree at a time.
 
