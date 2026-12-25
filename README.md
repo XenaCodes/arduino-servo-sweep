@@ -1,4 +1,3 @@
-<img width="2048" height="1435" alt="Arduino MEGA 2560" src="https://github.com/user-attachments/assets/daf9eb8e-a765-4dc9-b29a-9af93f5d82a1" />
 # Arduino-Servo-Sweep
 I recently bought an Arduino kit online and wanted to discover what the components do. One of them was the teeny tiny Tower Pro SG90 motor. Using the motor, an Arduino MEGA 2560 and a power supply module, I programmed the motor to rotate back and forth approximately 180 degrees. This is the first component I've explored, and there's more to come!
 
