@@ -4,7 +4,6 @@ I recently bought an Arduino kit online and wanted to discover what the componen
 This project is based on "Servo Motor SG90 Tower Pro - Arduino tutorial #24" by Bas on Tech: https://www.youtube.com/watch?v=ceTYMgdfhRk
 
 ## Parts used
-<img width="2048" height="1435" alt="Arduino MEGA 2560" src="https://github.com/user-attachments/assets/9c8dec08-31d7-414d-9015-28f8282ef177" />
 
 
 - Arduino Mega 2560
@@ -13,6 +12,7 @@ This project is based on "Servo Motor SG90 Tower Pro - Arduino tutorial #24" by 
 - Breadboard and jumper wires
 
 ## Connections
+<img width="1024" height="576" alt="Image" src="https://github.com/user-attachments/assets/ddb7a74d-4387-4e65-90b3-9849a5b7f96d" />
 - Servo
   - Brown wire to the negative rail on the breadboard
   - Red wire to the 5V pin on the power supply module
