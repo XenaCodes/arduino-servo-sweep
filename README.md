@@ -4,8 +4,7 @@ I recently bought an Arduino kit online and wanted to discover what the componen
 This project is based on "Servo Motor SG90 Tower Pro - Arduino tutorial #24" by Bas on Tech: https://www.youtube.com/watch?v=ceTYMgdfhRk
 
 ## Parts used
-
-
+<img width="2048" height="1435" alt="Arduino MEGA 2560" src="https://github.com/user-attachments/assets/a26b1fa0-21dd-4b24-8822-8e0dcad8e2e4" />
 - Arduino Mega 2560
 - Tower Pro SG90 servo
 - HW-131 power supply module and wall adapter
